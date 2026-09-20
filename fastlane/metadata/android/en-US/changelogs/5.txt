@@ -1,0 +1,12 @@
+Home screen widgets, four of them, in Jetpack Glance: Now Playing at 2x2 and
+4x2, a 4x1 transport strip, a Liked Songs shuffle, and a Lyric Line that shows
+the words as they are sung. Nothing polls -- the widgets are redrawn when
+playback changes, and the lyric line sleeps until the next line rather than
+ticking. They keep working with the app closed, and each previews as itself in
+the picker.
+
+Also: a queue popup that lists what is coming in the order it will actually
+play, with shuffle and repeat reachable from inside it; lyrics in one face
+throughout, and never overruled by an online lookup when the file has its own;
+and the first instrumented tests, including the three hand-written database
+migrations, now running against real SQLite.

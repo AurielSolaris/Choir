@@ -1,0 +1,1 @@
+A local-first music player. Your library, no accounts, no telemetry.

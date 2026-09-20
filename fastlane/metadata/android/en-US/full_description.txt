@@ -1,0 +1,26 @@
+<p><b>Your music, your device, nothing else.</b></p>
+
+<p>Choir is a local-first music player for Android, ported from the AOSP Music app to Kotlin, Compose and Media3. It plays the music on your device. No accounts, no streaming, no recommendations, no telemetry, and no record of what you listen to.</p>
+
+<p><b>Features</b></p>
+<ul>
+<li><b>Library:</b> tracks, albums, artists and playlists, read from MediaStore</li>
+<li><b>Folder browsing:</b> browse by directory through a folder you grant &mdash; how you reach files Android's media scanner never indexed</li>
+<li><b>Playback:</b> gapless-capable ExoPlayer backend, audio focus, becoming-noisy handling, media notification, lock-screen and Bluetooth controls</li>
+<li><b>Queue:</b> playing from an album, artist or search result queues that list, and it survives a restart. A popup shows what is actually coming next, in play order</li>
+<li><b>Playlists:</b> create, rename, reorder by dragging, import and export .m3u</li>
+<li><b>Liked songs:</b> a manual list, no algorithm</li>
+<li><b>Lyrics:</b> read from .lrc sidecars and from ID3v2 and Vorbis tags, scrolled in time with the song</li>
+<li><b>Formats:</b> everything Android guarantees, plus ALAC, Dolby, WavPack, Monkey's Audio and Windows Media. Choir brings its own readers for AIFF, WavPack, APE and ASF</li>
+<li><b>Widgets:</b> four for the home screen &mdash; now playing, a transport strip, a liked-songs shuffle, and the line of the song being sung. None of them polls</li>
+<li><b>Search:</b> instant filtering across titles, albums and artists</li>
+<li><b>Picker:</b> Choir answers other apps' "choose a track" requests</li>
+</ul>
+
+<p><b>About the Internet permission</b></p>
+
+<p>Choir holds the Internet permission for exactly one optional feature: fetching lyrics for tracks whose files have none. It is <b>off by default</b>, and while it is off nothing in Choir opens a connection.</p>
+
+<p>Switch it on and what leaves the device is a track's title, artist and length, sent to the lyric service you picked &mdash; nothing about you, and nothing about the rest of your library. LRCLIB (free, no account, no key) is the only provider enabled by default; NetEase and Musixmatch are opt-in, and you can point it at a service of your own.</p>
+
+<p>There is no account, no identifier, no library upload, no telemetry and no automatic update check.</p>
